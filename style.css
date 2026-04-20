@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(to right, #27d7ee, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta {
+    width: 450px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #000000;
+    padding-bottom: 20px;
+}
+
+.banner {
+    background-image: url(689e0a5286de8_450.webp);
+    width: 100%;
+    height: 200px;
+    border-radius: 10px 10px 0px 0px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.circulo {
+    background-image: url(descarga.jpg);
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+    top: 0px;
+    border: 2px solid #000000;
+    border-radius: 100px;
+    position: absolute;
+    left: 170px;
+    top: 150px;
+}
+
+.troilo {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 5px;
+}
+
+.info {
+    text-align: center;
+    margin:  0 10px 0;
+}
+
+ol {
+    font-weight: center;
+    padding-left: 30px;
+    margin: 10px 20px;
+}
+
+.seguir {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0 10px 0;
+}
+
+.seguir img {
+    height: 45px;
+    width: auto;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0 0 0;
+}
+
